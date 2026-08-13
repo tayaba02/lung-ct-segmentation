@@ -1,0 +1,9 @@
+tensorflow>=2.12 
+torch>=2.0 
+torch-geometric 
+scikit-image 
+scikit-learn 
+numpy 
+matplotlib 
+opencv-python 
+nibabel
